@@ -1,0 +1,4 @@
+com\example\sms_sender\SmsSenderApplicationTests.class
+com\example\sms_sender\service\KafkaProducerServiceTest.class
+com\example\sms_sender\service\ThirdPartyVendorMockTest.class
+com\example\sms_sender\service\BlocklistServiceTest.class
